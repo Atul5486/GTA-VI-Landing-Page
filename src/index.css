@@ -1,0 +1,51 @@
+@import "tailwindcss";
+html,
+  body {
+    background: #111;
+    height: 300vh;
+    overflow-x: hidden;
+    overscroll-behavior: none;
+    color: white;
+    margin: 0;
+    width: 100%;
+  }
+:root{
+  --font-sans:"GTA",sysmte-ui,sans-serif;
+  --font-narrow:"GTANarrow",system-ui,sans-serif;
+}
+@font-face{
+  font-family: GTA;
+  src: url("/fonts/gta-regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face{
+  font-family: GTA;
+  src: url("/fonts/gta-bold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face{
+  font-family: GTANarrow;
+  src: url("/fonts/gta-narrow.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face{
+  font-family: GTA;
+  src: url("/fonts/gta-semibold.woff") format("woff");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+#logo-mask{
+  background:white;
+  mask-image: url('./assets/logo-stack.svg');
+  mask-position: center 25%;
+  mask-repeat: no-repeat;
+  mask-size: clamp(6000vh, 3500%, 0vh);
+}
